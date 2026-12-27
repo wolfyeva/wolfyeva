@@ -1,15 +1,21 @@
 # Hi, I’m Wolfyeva 👋
 
-I’m based in Taiwan and build tools for analyzing badminton video. My work connects computer vision with the decisions people make when reviewing a rally.
+I’m based in Taiwan. I build computer vision tools and desktop interfaces for reviewing badminton video. My research focuses on human–computer interaction (HCI), especially how people check and correct predictions during a rally.
 
 [Portfolio](https://wolfyeva.github.io/) · [Résumé (PDF)](https://wolfyeva.github.io/Wolfyeva-Resume.pdf)
 
 ## Selected work
 
-### 01 · S² Revision 2
-**Master’s thesis · Video annotation · Private project**
+### 01 · S² Label Revision Tool
+**Master’s thesis · HCI · Computer vision · Python · PyQt5 · OpenCV · NumPy · pandas**
 
-One racket contact ends one shot and starts the next. For my thesis, I built a desktop tool that helps reviewers check that moment against the video and keep the annotations for adjacent shots consistent.
+One racket contact ends one shot and starts the next. For my thesis, I built an editor that lets reviewers correct that shared frame once and check both shots against the match video.
+
+- **Inspect the rally.** The editor overlays the shuttle path, player positions and landing point, with separate visual cues for observed and estimated points.
+- **Check a decision.** If a smash is labeled with a low contact, the interface flags the conflict. Reviewers can step through the footage, change the label and undo an edit.
+- **Keep records aligned.** The editor maps each rally’s tracking frames to the full match timeline and checks neighboring labels for inconsistencies.
+
+[Read about the interaction design](https://wolfyeva.github.io/#research) · Source code and research data remain private.
 
 ### 02 · [TrackNetV2](https://github.com/wolfyeva/TrackNetV2)
 **Computer vision · Python · PyTorch**
