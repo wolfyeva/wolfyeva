@@ -1,16 +1,24 @@
-# Hi, I'm Wolfyeva 👋
+# Hi, I’m Wolfyeva 👋
 
-I build computer vision tools for badminton videos and write software in Python, C, and Java. I’m especially interested in what happens when a model loses track of a fast-moving object.
+I’m based in Taiwan and build tools for analyzing badminton video. My work connects computer vision with the decisions people make when reviewing a rally.
 
-## [TrackNetV2](https://github.com/wolfyeva/TrackNetV2) · Python and PyTorch
+[Portfolio](https://wolfyeva.github.io/) · [Résumé (PDF)](https://wolfyeva.github.io/Wolfyeva-Resume.pdf)
 
-TrackNetV2 tracks the shuttlecock during a rally and exports an annotated video and a CSV. When the model can’t locate the shuttlecock, the CSV still records the frame with `Visibility=0`. That keeps the predictions aligned with the video.
+## Selected work
 
-[See the trajectory](https://github.com/wolfyeva/TrackNetV2/blob/main/docs/trajectory.svg) · [Inspect the frame data](https://github.com/wolfyeva/TrackNetV2/blob/main/examples/rally_ball.csv)
+### 01 · S² Revision 2
+**Master’s thesis · Video annotation · Private project**
 
-I also maintain the project. When a user reported that training failed on Windows, I reproduced the error, traced it to a hard-coded path separator, and [documented the fix](https://github.com/wolfyeva/TrackNetV2/issues/1#issuecomment-8122219371).
+One racket contact ends one shot and starts the next. For my thesis, I built a desktop tool that helps reviewers check that moment against the video and keep the annotations for adjacent shots consistent.
 
-## More projects
+### 02 · [TrackNetV2](https://github.com/wolfyeva/TrackNetV2)
+**Computer vision · Python · PyTorch**
 
-- **[Mini LISP Interpreter](https://github.com/wolfyeva/Mini_LISP_Interpreter)** · C, Flex, Bison. Why does `(if #f (/ 5 0) 17)` return `17`? The interpreter builds a syntax tree and evaluates only the selected branch. The [test suite](https://github.com/wolfyeva/Mini_LISP_Interpreter/blob/main/tests/test_interpreter.py) checks this behavior, type errors, and integer overflow.
-- **[Stock Trading Platform](https://github.com/wolfyeva/Stock_Trading_Platform)** · JavaFX, Maven, JUnit. Replay historical prices, place simulated orders, and see how the next closing price changes an open position. [GitHub Actions](https://github.com/wolfyeva/Stock_Trading_Platform/blob/main/.github/workflows/build.yml) runs unit and UI tests on Windows and Linux.
+The tracker exports an annotated video and a row for every frame. When the model loses sight of the shuttlecock, it flags the missing position so predictions stay aligned with the footage. I also reproduced and [fixed a Windows training issue](https://github.com/wolfyeva/TrackNetV2/issues/1#issuecomment-8122219371) reported by a user.
+
+[Explore a rally frame by frame](https://wolfyeva.github.io/#tracknet) · [See the prediction format](https://github.com/wolfyeva/TrackNetV2/blob/main/examples/rally_ball.csv)
+
+### 03 · [Stock Trading Platform](https://github.com/wolfyeva/Stock_Trading_Platform)
+**Desktop software · JavaFX · JUnit · Maven**
+
+I built a simulator for replaying historical prices and placing practice trades. A [desktop integration test](https://github.com/wolfyeva/Stock_Trading_Platform/blob/main/src/test/java/finalProject/controllers/DesktopFlowIT.java) runs the packaged app on Windows and Linux, buys and sells a share, and checks the saved balance after signing back in.
